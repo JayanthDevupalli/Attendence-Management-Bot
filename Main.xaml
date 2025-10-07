@@ -1,0 +1,338 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap:VirtualizedContainerService.HintSize="865,3974" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:sc="clr-namespace:System.ComponentModel;assembly=System.ComponentModel.TypeConverter" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:ue="clr-namespace:UiPath.Excel;assembly=UiPath.Excel.Activities" xmlns:ueab="clr-namespace:UiPath.Excel.Activities.Business;assembly=UiPath.Excel.Activities" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <scg:List x:TypeArguments="x:String" Capacity="78">
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Runtime.InteropServices</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Excel.Activities.Business</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.Triggers</x:String>
+      <x:String>UiPath.Platform.Triggers.Scope</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Shared.Activities.Business</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+    </scg:List>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <scg:List x:TypeArguments="AssemblyReference" Capacity="64">
+      <AssemblyReference>Microsoft.Bcl.AsyncInterfaces</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Composition</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization</AssemblyReference>
+      <AssemblyReference>System.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.ValueTuple</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+    </scg:List>
+  </TextExpression.ReferencesForImplementation>
+  <sap:WorkflowViewStateService.ViewState>
+    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+      <x:Boolean x:Key="ShouldExpandAll">True</x:Boolean>
+      <x:Boolean x:Key="ShouldCollapseAll">False</x:Boolean>
+    </scg:Dictionary>
+  </sap:WorkflowViewStateService.ViewState>
+  <Sequence DisplayName="Attendance SMS Automation Main Sequence" sap:VirtualizedContainerService.HintSize="924.4000000000001,3904.8" sap2010:WorkflowViewState.IdRef="Sequence_2">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ueab:ExcelProcessScopeX DisplayAlerts="{x:Null}" ExistingProcessAction="{x:Null}" FileConflictResolution="{x:Null}" LaunchMethod="{x:Null}" LaunchTimeout="{x:Null}" MacroSettings="{x:Null}" ProcessMode="{x:Null}" ShowExcelWindow="{x:Null}" DisplayName="Excel Process Scope-Retriving data from the Excel Sheet" sap:VirtualizedContainerService.HintSize="821.6,3881.6" sap2010:WorkflowViewState.IdRef="ExcelProcessScopeX_1">
+      <ueab:ExcelProcessScopeX.Body>
+        <ActivityAction x:TypeArguments="ui:IExcelProcess">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="ui:IExcelProcess" Name="ExcelProcessScopeTag" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="788,3772" sap2010:WorkflowViewState.IdRef="Sequence_7">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ueab:ExcelApplicationCard Password="{x:Null}" ReadFormatting="{x:Null}" DisplayName="Excel File-Data Excel file" sap:VirtualizedContainerService.HintSize="754.4,3712" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_1" WorkbookPath="Sample data.xlsx">
+              <ueab:ExcelApplicationCard.Body>
+                <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="ue:IWorkbookQuickHandle" Name="Excel" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="720.8,3419.2" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Application: Phone Link (Opening the phone link app to send the sms)" sap:VirtualizedContainerService.HintSize="687.2,3359.2" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" ScopeGuid="3352c8bd-bb04-4f1f-b161-1298c4fccb21" Version="V1">
+                      <uix:NApplicationCard.Body>
+                        <ActivityAction x:TypeArguments="x:Object">
+                          <ActivityAction.Argument>
+                            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                          </ActivityAction.Argument>
+                          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="653.6,3044.8" sap2010:WorkflowViewState.IdRef="Sequence_1">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <ueab:ExcelForEachRowX DisplayName="For Each Excel Row-Loops through each row i.e. each student" EmptyRowBehavior="Stop" HasHeaders="True" sap:VirtualizedContainerService.HintSize="620,2983.2" sap2010:WorkflowViewState.IdRef="ExcelForEachRowX_1" Range="[Excel.Sheet(&quot;Sheet1&quot;)]" SaveAfterEachRow="False">
+                              <ueab:ExcelForEachRowX.Body>
+                                <ActivityAction x:TypeArguments="ue:CurrentRowQuickHandle, x:Int32">
+                                  <ActivityAction.Argument1>
+                                    <DelegateInArgument x:TypeArguments="ue:CurrentRowQuickHandle" Name="CurrentRow" />
+                                  </ActivityAction.Argument1>
+                                  <ActivityAction.Argument2>
+                                    <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentIndex" />
+                                  </ActivityAction.Argument2>
+                                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="586.4,2773.6" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                                    <Sequence.Variables>
+                                      <Variable x:TypeArguments="x:String" Name="Name" />
+                                      <Variable x:TypeArguments="x:String" Name="PeriodsCount" />
+                                      <Variable x:TypeArguments="x:String" Name="PeriodCount" />
+                                    </Sequence.Variables>
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <If Condition="[CurrentRow.ByField(&quot;Total Present&quot;).ToInt &lt; 6]" DisplayName="If-Checks if student is present or absent.If absent even for 1 period sends sms to parent." sap:VirtualizedContainerService.HintSize="552.8,2712" sap2010:WorkflowViewState.IdRef="If_1">
+                                      <If.Then>
+                                        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="551.2,2491.2" sap2010:WorkflowViewState.IdRef="Sequence_10">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                          <Assign DisplayName="Assigning how many periods student was present to a variable" sap:VirtualizedContainerService.HintSize="517.6,113.6" sap2010:WorkflowViewState.IdRef="Assign_7">
+                                            <Assign.To>
+                                              <OutArgument x:TypeArguments="x:String">[PeriodCount]</OutArgument>
+                                            </Assign.To>
+                                            <Assign.Value>
+                                              <InArgument x:TypeArguments="x:String">[CurrentRow.ByField("Total Present")]</InArgument>
+                                            </Assign.Value>
+                                          </Assign>
+                                          <uix:NClick ClickType="Single" DisplayName="Clicking to send sms" sap:VirtualizedContainerService.HintSize="517.6,189.6" sap2010:WorkflowViewState.IdRef="NClick_1" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="3352c8bd-bb04-4f1f-b161-1298c4fccb21" Version="V1">
+                                            <uix:NClick.Target>
+                                              <uix:TargetAnchorable DesignTimeRectangle="1407, 432, 80, 80" ElementType="Button" FriendlyName="'New message'" FullSelectorArgument="&lt;wnd cls='Microsoft.UI.Content.DesktopChildSiteBridge' /&gt;&lt;ctrl automationid='NewMessageButton' /&gt;" FuzzySelectorArgument="&lt;wnd cls='Microsoft.UI.Content.DesktopChildSiteBridge' /&gt;&lt;ctrl automationid='NewMessageButton' role='push button' check:text='New message' /&gt;" Guid="d9b19188-a795-4425-aaee-c6badb7003b1" ImageBase64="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" InformativeScreenshot="ac6e3a7dff8475a29b0ac77a4bd66a6f.png" ScopeSelectorArgument="&lt;wnd app='phoneexperiencehost.exe' cls='WinUIDesktopWin32WindowClass' title='Phone Link' /&gt;" SearchSteps="Selector, FuzzySelector, Image" />
+                                            </uix:NClick.Target>
+                                          </uix:NClick>
+                                          <ui:SetValue AlterIfDisabled="{x:Null}" ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Typing Mobile No." sap:VirtualizedContainerService.HintSize="517.6,188" sap2010:WorkflowViewState.IdRef="SetValue_1" Text="[CurrentRow.ByField(&quot;Ph No&quot;)]">
+                                            <ui:SetValue.Target>
+                                              <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="59f9e305-1917-4b1f-bfe0-f55806a51219" InformativeScreenshot="f0b84ad2db9d4ce815d2a289527a1184" Selector="&lt;wnd cls='Microsoft.UI.Content.DesktopChildSiteBridge' /&gt;&lt;ctrl name='Conversation Content' role='grouping' /&gt;&lt;ctrl automationid='TextBox' /&gt;">
+                                                <ui:Target.TimeoutMS>
+                                                  <InArgument x:TypeArguments="x:Int32" />
+                                                </ui:Target.TimeoutMS>
+                                                <ui:Target.WaitForReady>
+                                                  <InArgument x:TypeArguments="ui:WaitForReady" />
+                                                </ui:Target.WaitForReady>
+                                              </ui:Target>
+                                            </ui:SetValue.Target>
+                                          </ui:SetValue>
+                                          <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Clicking Enter" EmptyFieldMode="None" sap:VirtualizedContainerService.HintSize="517.6,250.4" sap2010:WorkflowViewState.IdRef="NTypeInto_4" ScopeIdentifier="3352c8bd-bb04-4f1f-b161-1298c4fccb21" Text="%[k(enter)]" Version="V1">
+                                            <uix:NTypeInto.Target>
+                                              <uix:TargetAnchorable DesignTimeRectangle="1601, 270, 1228, 64" ElementType="InputBox" FriendlyName="'To'" FullSelectorArgument="&lt;wnd cls='Microsoft.UI.Content.DesktopChildSiteBridge' /&gt;&lt;ctrl name='Conversation Content' role='grouping' /&gt;&lt;ctrl automationid='TextBox' /&gt;" FuzzySelectorArgument="&lt;wnd cls='Microsoft.UI.Content.DesktopChildSiteBridge' /&gt;&lt;ctrl name='Conversation Content' role='grouping' /&gt;&lt;ctrl automationid='TextBox' role='editable text' /&gt;" Guid="76803b28-b030-40da-b030-f0fd9ba64b78" ImageBase64="iVBORw0KGgoAAAANSUhEUgAABNAAAABECAYAAABAisijAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAHYcAAB2HAY/l8WUAAAV+SURBVHhe7d27cltFAIBhnsWxHDuOdbesmx2GYYCJaUVJuvACadyk8UyKZMYpwkwoaOnhAdJQ8gI8AWlThH7JHuYosrXaWMExOvJXfOMZ7Z5t5fPPrvazu3uNkFb/SKm1otRcANbBHpewl/isFMcAAIBVlQlopfTL0uVc5VoArKp0FOK8+MWb+jya/4IGAABWRzagNVudsL9/EPqDURiODsNofLRAHFtk2fkArKIx/9F4RuozAADgOo1GozAcDkOv1wutVisZzkrJgNZotsPBweDdC1Mqfi2SfuH61zJzAVhF52PQe5edR5T+4v7wOAAA8KkNBoPQaDQuF9AazdZ0t9lwOH73YDNsb++EWm0r3Lp1CwAAAAAqr1arhZ2dnSKaxd1oZUhL7UabCWj1UG80w3A0LnYQdLv7obYlmgEAAACw3ra2tkKn0ykCWoxpzWZzcUDr9+OxzcPQ7nTD5mYtuSAAAAAArKMyosXjnMmA1mp1ing2GIzsPAMAAADgxok70fr9/txRzmlAi7dtxoAWf/MstQAAAAAArLt4fDMGtHg751xAGwzjb58dhTt3dpMPAwAAAMC6297env4W2lxAK2/edHwTAAAAgJsq3s4ZA1o0F9BiPItSDwIAAADATSGgAQAAAECGgAYAAAAAGdce0F6/fl1IjQEAAADAqhHQAAAAACBDQAMAAACADAENAAAAADIENAAAAADIENAAAAAAIENAAwAAAIAMAQ0AAAAAMgQ0AAAAAMgQ0AAAAAAgQ0ADAAAAgIxrD2hv3rwJb9/+HV6+/Gkpk8kkuR4AAAAAfEoCGgAAAABkXHtAW3SE88mTJ0Uoe/To0dwYAAAAAPxfBDQAAAAAyBDQAAAAACBDQAMAAACAjMoFtKOje+Hk5CQ8ffasmF+Kzz98+EPyGQAAAAD4WJUKaDGQvXjx47lwdlEMa81WK/k8AAAAACyrMgHt+wcPppHs9PQ0HB8fnxufjWsxos2OAQAAAMDHqkxAOzt7Xow/fvw4OR7FqFZGNsc5AQAAALgKlQhos7vPPnQ8Mwa2OC+ulxoHAAAAgGVUIqDFzy4bxWZjW2ocAAAAAJZRiYCWG7toMpkIaAAAAABcGQENAAAAADIqEdBOTk6KsTjn4thF5RHOeCNnahwAAAAAllGJgBZv1Cyj2GUvETg9PU2OAwAAAMAyKhHQYjSL8SyOx0B2cbx0fHxczIniUc7UHAAAAABYRiUCWlTuQovi7rIYyy6OXyayAQAAAMAyKhPQotmItoh4BgAAAMBVqlRAi46O7hWR7Ozs+TSaxZ1ncVeaY5sAAAAAXLWVCWgAAAAAsIoENAAAAADIENAAAAAAIENAAwAAAIAMAQ0AAAAAMgQ0AAAAAMgQ0AAAAAAg49oDGgAAAABUiYAGAAAAABkCGgAAAABkCGgAAAAAkLEwoA1Hh0VA29q6nXwQAAAAANZdrVZbHNAGw3ER0HZ37yYfBgAAAIB1t7OzU8Sz4XA4H9B6vX4R0Lr7veTDAAAAALDu2u12EdD6/f58QGu3u9PfQbu7V08uAAAAAADrKsay8vhmt9udD2h79eY0oI3Gh6HeaIaNjfRiAAAAALAuNjY2Qr1eD6PRqIhn8W+j0ZgPaFG325uJaEfhoD94N6kebm9vh43E4gAAAABQRZubm8WFAbu7u+Hg4GC68+zi7rO5gBZ99cuf4dvfAwAAAADcOLGNNXrvLxBIBrR6byyiAQAAAHDjxCbWuvf1uXiWDGhlRPv86W/JhQAAAABg3Xz58x9zO8+yAa3Uvv9dEdK++fWv5MIAAAAAUFWxeX3x4lXo3J8kw1kpG9BYB3WAtREvtuFTSf+jAAAACGg3UPqlFKAK0uGHq5H+RwEAANgL/wCbB5sqNVOz5QAAAABJRU5ErkJggg==" InformativeScreenshot="92ced3c797347e4b2e3d0d229e846492.png" ScopeSelectorArgument="&lt;wnd app='phoneexperiencehost.exe' cls='WinUIDesktopWin32WindowClass' title='Phone Link' /&gt;" SearchSteps="Selector, FuzzySelector, Image">
+                                                <uix:TargetAnchorable.Anchors>
+                                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                    <uix:Target DesignTimeRectangle="733, 84, 2160, 96" FriendlyName="'Features'" FullSelectorArgument="&lt;wnd cls='Microsoft.UI.Content.DesktopChildSiteBridge' /&gt;&lt;ctrl automationid='NavView' /&gt;" FuzzySelectorArgument="&lt;wnd cls='Microsoft.UI.Content.DesktopChildSiteBridge' /&gt;&lt;ctrl automationid='NavView' role='client' check:text='Features' /&gt;" ImageBase64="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" SearchSteps="Selector, FuzzySelector, Image" />
+                                                  </scg:List>
+                                                </uix:TargetAnchorable.Anchors>
+                                              </uix:TargetAnchorable>
+                                            </uix:NTypeInto.Target>
+                                          </uix:NTypeInto>
+                                          <uix:NClick ClickType="Single" DisplayName="Clicking on the area where sms is will get typed" sap:VirtualizedContainerService.HintSize="517.6,189.6" sap2010:WorkflowViewState.IdRef="NClick_3" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="3352c8bd-bb04-4f1f-b161-1298c4fccb21" Version="V1">
+                                            <uix:NClick.Target>
+                                              <uix:TargetAnchorable DesignTimeRectangle="1601, 1525, 1228, 80" ElementType="InputBox" FriendlyName="'Send a'" FullSelectorArgument="&lt;wnd cls='Microsoft.UI.Content.DesktopChildSiteBridge' /&gt;&lt;ctrl name='Conversation Content' role='grouping' /&gt;&lt;ctrl automationid='InputTextBox' /&gt;" FuzzySelectorArgument="&lt;wnd cls='Microsoft.UI.Content.DesktopChildSiteBridge' /&gt;&lt;ctrl name='Conversation Content' role='grouping' /&gt;&lt;ctrl automationid='InputTextBox' role='editable text' /&gt;" Guid="765b661d-03f9-412e-8ec2-9938870b9b6e" ImageBase64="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" InformativeScreenshot="e93aa7b218fa92236f73ae108b5e5ed7.png" ScopeSelectorArgument="&lt;wnd app='phoneexperiencehost.exe' cls='WinUIDesktopWin32WindowClass' title='Phone Link' /&gt;" SearchSteps="Selector, FuzzySelector, Image" />
+                                            </uix:NClick.Target>
+                                          </uix:NClick>
+                                          <ui:IfElseIf DisplayName="If-Else (Checks no. of periods attended and sends sms accordingly)" sap:VirtualizedContainerService.HintSize="517.6,1196.8" sap2010:WorkflowViewState.IdRef="IfElseIf_1">
+                                            <ui:IfElseIf.ConditionBlocks>
+                                              <sc:BindingList x:TypeArguments="ui:IfElseIfBlock" AllowEdit="True" AllowNew="True" AllowRemove="True" RaiseListChangedEvents="True">
+                                                <ui:IfElseIfBlock BlockType="If" Condition="[CurrentRow.ByField(&quot;Total Present&quot;).ToInt = 0]">
+                                                  <ui:IfElseIfBlock.Then>
+                                                    <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="467.2,466.4" sap2010:WorkflowViewState.IdRef="Sequence_8">
+                                                      <Sequence.Variables>
+                                                        <Variable x:TypeArguments="x:String" Name="PeriodsCount" />
+                                                        <Variable x:TypeArguments="x:String" Name="message" />
+                                                        <Variable x:TypeArguments="x:String" Name="Name" />
+                                                        <Variable x:TypeArguments="x:String" Name="StudentName" />
+                                                      </Sequence.Variables>
+                                                      <sap:WorkflowViewStateService.ViewState>
+                                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                        </scg:Dictionary>
+                                                      </sap:WorkflowViewStateService.ViewState>
+                                                      <Assign DisplayName="Assigning name of the student to a variable." sap:VirtualizedContainerService.HintSize="433.6,113.6" sap2010:WorkflowViewState.IdRef="Assign_11">
+                                                        <Assign.To>
+                                                          <OutArgument x:TypeArguments="x:String">[StudentName]</OutArgument>
+                                                        </Assign.To>
+                                                        <Assign.Value>
+                                                          <InArgument x:TypeArguments="x:String">[CurrentRow.ByField("Name")]</InArgument>
+                                                        </Assign.Value>
+                                                      </Assign>
+                                                      <Assign DisplayName="Assigning the message to a variable" sap:VirtualizedContainerService.HintSize="433.6,113.6" sap2010:WorkflowViewState.IdRef="Assign_4">
+                                                        <Assign.To>
+                                                          <OutArgument x:TypeArguments="x:String">[message]</OutArgument>
+                                                        </Assign.To>
+                                                        <Assign.Value>
+                                                          <InArgument x:TypeArguments="x:String">["Dear Parent, Your ward " + StudentName + " was absent to college today".ToString]</InArgument>
+                                                        </Assign.Value>
+                                                      </Assign>
+                                                      <ui:SetValue AlterIfDisabled="{x:Null}" ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Set Text 'editable text'" sap:VirtualizedContainerService.HintSize="433.6,179.2" sap2010:WorkflowViewState.IdRef="SetValue_2" Text="[message]">
+                                                        <ui:SetValue.Target>
+                                                          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="62c1fa1b-5a7a-4a3b-9e37-eebd83b4f807" InformativeScreenshot="e319439fd32d6d679f6911013dda6cbf" Selector="&lt;wnd cls='Microsoft.UI.Content.DesktopChildSiteBridge' /&gt;&lt;ctrl name='Conversation Content' role='grouping' /&gt;&lt;ctrl automationid='InputTextBox' /&gt;">
+                                                            <ui:Target.TimeoutMS>
+                                                              <InArgument x:TypeArguments="x:Int32" />
+                                                            </ui:Target.TimeoutMS>
+                                                            <ui:Target.WaitForReady>
+                                                              <InArgument x:TypeArguments="ui:WaitForReady" />
+                                                            </ui:Target.WaitForReady>
+                                                          </ui:Target>
+                                                        </ui:SetValue.Target>
+                                                      </ui:SetValue>
+                                                    </Sequence>
+                                                  </ui:IfElseIfBlock.Then>
+                                                </ui:IfElseIfBlock>
+                                                <ui:IfElseIfBlock BlockType="Else">
+                                                  <ui:IfElseIfBlock.Then>
+                                                    <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="467.2,466.4" sap2010:WorkflowViewState.IdRef="Sequence_14">
+                                                      <Sequence.Variables>
+                                                        <Variable x:TypeArguments="x:String" Name="message" />
+                                                        <Variable x:TypeArguments="x:String" Name="PeriodsCount" />
+                                                        <Variable x:TypeArguments="x:String" Name="Studentame" />
+                                                      </Sequence.Variables>
+                                                      <sap:WorkflowViewStateService.ViewState>
+                                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                        </scg:Dictionary>
+                                                      </sap:WorkflowViewStateService.ViewState>
+                                                      <Assign DisplayName="Assigning name of the student to a variable." sap:VirtualizedContainerService.HintSize="433.6,113.6" sap2010:WorkflowViewState.IdRef="Assign_12">
+                                                        <Assign.To>
+                                                          <OutArgument x:TypeArguments="x:String">[Studentame]</OutArgument>
+                                                        </Assign.To>
+                                                        <Assign.Value>
+                                                          <InArgument x:TypeArguments="x:String">[CurrentRow.ByField("Name")]</InArgument>
+                                                        </Assign.Value>
+                                                      </Assign>
+                                                      <Assign DisplayName="Assigning the message to a variable" sap:VirtualizedContainerService.HintSize="433.6,113.6" sap2010:WorkflowViewState.IdRef="Assign_10">
+                                                        <Assign.To>
+                                                          <OutArgument x:TypeArguments="x:String">[message]</OutArgument>
+                                                        </Assign.To>
+                                                        <Assign.Value>
+                                                          <InArgument x:TypeArguments="x:String">["Dear Parent, Your ward " + Studentame + " was present for only " + PeriodCount +" periods today".ToString]</InArgument>
+                                                        </Assign.Value>
+                                                      </Assign>
+                                                      <ui:SetValue AlterIfDisabled="{x:Null}" ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Set Text 'editable text'" sap:VirtualizedContainerService.HintSize="433.6,179.2" sap2010:WorkflowViewState.IdRef="SetValue_3" Text="[message]">
+                                                        <ui:SetValue.Target>
+                                                          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="62c1fa1b-5a7a-4a3b-9e37-eebd83b4f807" InformativeScreenshot="e319439fd32d6d679f6911013dda6cbf" Selector="&lt;wnd cls='Microsoft.UI.Content.DesktopChildSiteBridge' /&gt;&lt;ctrl name='Conversation Content' role='grouping' /&gt;&lt;ctrl automationid='InputTextBox' /&gt;">
+                                                            <ui:Target.TimeoutMS>
+                                                              <InArgument x:TypeArguments="x:Int32" />
+                                                            </ui:Target.TimeoutMS>
+                                                            <ui:Target.WaitForReady>
+                                                              <InArgument x:TypeArguments="ui:WaitForReady" />
+                                                            </ui:Target.WaitForReady>
+                                                          </ui:Target>
+                                                        </ui:SetValue.Target>
+                                                      </ui:SetValue>
+                                                    </Sequence>
+                                                  </ui:IfElseIfBlock.Then>
+                                                </ui:IfElseIfBlock>
+                                              </sc:BindingList>
+                                            </ui:IfElseIf.ConditionBlocks>
+                                          </ui:IfElseIf>
+                                          <uix:NClick ClickType="Single" DisplayName="Clicking Send" sap:VirtualizedContainerService.HintSize="517.6,189.6" sap2010:WorkflowViewState.IdRef="NClick_2" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="3352c8bd-bb04-4f1f-b161-1298c4fccb21" Version="V1">
+                                            <uix:NClick.Target>
+                                              <uix:TargetAnchorable DesignTimeRectangle="2701, 1613, 80, 80" ElementType="Button" FriendlyName="'Send'" FullSelectorArgument="&lt;wnd cls='Microsoft.UI.Content.DesktopChildSiteBridge' /&gt;&lt;ctrl name='Conversation Content' role='grouping' /&gt;&lt;ctrl automationid='SendMessageButton' /&gt;" FuzzySelectorArgument="&lt;wnd cls='Microsoft.UI.Content.DesktopChildSiteBridge' /&gt;&lt;ctrl name='Conversation Content' role='grouping' /&gt;&lt;ctrl automationid='SendMessageButton' role='push button' check:text='Send' /&gt;" Guid="76b66179-57d4-4717-94d2-02ae0eb1d52e" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAFQAAABUCAYAAAAcaxDBAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAHYcAAB2HAY/l8WUAAALLSURBVHhe7dghTxxRFMVxQpoGkqZpGhISkgpE5X6DfoAKTB0KAwaBQWAqMJDUVKD7ASqra6uR9ZVILG7IIbmbx+TO7DBz3p33tkf8k2Vn2GR++3bfnd1YLBaN4iVQcgIlJ1ByAiUnUHICJSdQcgIlJ1ByAiUnUHICJSdQcgIlJ1ByAiUnUHICJSdQcgIlJ1ByAiWXHfT19b9m8/t98+7sV/Px04F7zjqVHRSYGzcPTxns/ucT99x1KDvo9tfbJWjam4s/awmbHXTn+McSEaszXbEGu3d45f5vjWUHxSo0PIMD8qtvd89gty7/rgVsdlCEjQlob89/P3sesHbMwt94Pj2vpkJAAWlY3nGsTKzQFBYruEbYENAPXy6WUH0bEWDxnZrC1jZyhYAi24yGrDqgd8GWPhmEgRoQxijvuBfwuiaDUmHDQLEyDcQ73hc+7rWMXGGgQDGI3aMb95wh4Y0peeQKA0Vd49OYAFviyBUKio8tLhwrzDs+ptJGrlDQoePTmEoZuUJBkW0s+NgDYWzea6O5R65w0PbFju396U/39S1v5MJj71xm4aBdP+e9tFWTAr5D29+tXbe+zMJB7eJybRp43TnHqlBQrCq7SOZGYYN/GxKfhihIKxR01a9OL63vDmquW9NQUFtBQPCOD61rJ8cbNhekFQaKC7WLxzzqnbMq/F8Js2ZfYaAYcwzAO94Xvge77oZKgbTCQG1cwgrzjnt5o8+ct5VDCgM1kCG/NM09+kwpBHTIuFTS6DOlEFDbSLDK2sdKHH2mFAJqqy69/y559JlSdtD0Jzs8rmH0mVJ2UBuXUC2jz5Syg7YRU0jv/NrLDppC1jL6TCk7KDaZ2kafKWUH/d8SKDmBkhMoOYGSEyg5gZITKDmBkhMoOYGSEyg5gZITKDmBkhMoOYGSEyg5gZITKDmBkhMoOYGSEyg5gZITKDmBUls0j592LBGLtbFUAAAAAElFTkSuQmCC" InformativeScreenshot="3383502b90fed9607404a8fcb3efa932.png" ScopeSelectorArgument="&lt;wnd app='phoneexperiencehost.exe' cls='WinUIDesktopWin32WindowClass' title='Phone Link' /&gt;" SearchSteps="Selector, FuzzySelector, Image" />
+                                            </uix:NClick.Target>
+                                          </uix:NClick>
+                                          <Delay Duration="00:00:02" sap:VirtualizedContainerService.HintSize="517.6,113.6" sap2010:WorkflowViewState.IdRef="Delay_1" />
+                                        </Sequence>
+                                      </If.Then>
+                                      <If.Else>
+                                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="551.2,89.6" sap2010:WorkflowViewState.IdRef="Sequence_11">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                        </Sequence>
+                                      </If.Else>
+                                    </If>
+                                  </Sequence>
+                                </ActivityAction>
+                              </ueab:ExcelForEachRowX.Body>
+                            </ueab:ExcelForEachRowX>
+                          </Sequence>
+                        </ActivityAction>
+                      </uix:NApplicationCard.Body>
+                      <uix:NApplicationCard.TargetApp>
+                        <uix:TargetApp Area="-13, -13, 2906, 1730" FilePath="C:\Program Files\WindowsApps\Microsoft.YourPhone_1.23042.108.0_x64__8wekyb3d8bbwe\phoneexperiencehost.exe" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAHYcAAB2HAY/l8WUAAAR5SURBVFhH7ZV7TFtVHMdrpn/ooLS9t723JWEmJpMY0GliTIzGBDXZ1PmIf/mfJoqMjQ2kUFoeLTI23jg2ZWoW/xOQLRvlPR6FAtt4bTAGmxuFxT/2hyai/xrTr79zemghvdoVTEzMTvLJTR+5n+/33HvO0T0Y6yPx7Ty3tWlhLfnbu2BYv16B7XQIa/MyrF/dgfXL21BP/Qj1JNF0C+qJm1C/WILSuAi1YRFK/QKUugVYaq/DUjPPMVddg4UwH78K87FZmCtnsDMj0y20kWHj4lUkf7MKG8mtpwOwNQdIvAyViwkmPkliIVcal6CSXKm/ES2vniM5SZm4cjbIxJyj05BcQ2tCGxm2sJg1Dol5Yy4Vjakth0kb1qXXOZaaOSisMYk3NRatZRLLFVOQP5+EXD4JoY2MdbGNpls9sYRdzTeQfnY1RPsK0n9gBJDWxlhGWusy0om0ljtI+/42J/W7RZg9Y9RyirUm4XRwk5jLr0ByX9IIwBrTc1abqOHxSWTM/Ip37yHMq7O/ha+vTPwSZuN/GE+33oRcMiKkU0F+pcaS5zJkhvsypLKJ6ADh51w3D7ViHBmTP2+68Qvdd/HWyh946sw8dp+aDrPxP4znzt2C7LxIskuhxh5qTGLWWiak0gliXCMAe7vZc669CrXcj5dH72Ff4M+4eaZlEbKjD3LZmBCzxiSm1kwslYzDVOzXCMCWFKN6Fop7hJ79Cp4f/T1uHq8f4wGkEj9vvS42lYyReAxGlx9G56h2AL6eq2aglPm2EYDEBT2Qikc3tGZyP0wkN5HcWDQSHYDJ+Xo+Ng2ldGjrAeoogL2b1rqPiyVqbXKRlMQm5wiMDh8MhcMaAWgT4Wv66CQsxYN86WkJYrGrlkT5nSQb3tSYiTkkNxQMaQQQO5hScQUW18A2ApAsrwMmxxATByNigsQGO5E/GB0gvH2WT8Ds7KcAAU1BLFJqSJR7gWQDTBxk020oIOyDJB6A4TMib0AjANs+2bbpGYe5qA9p7cuaglikVFOAI+dhtF9kUx1k080ac3kefUck5fZHBwjt23RY0Po1O3phbZxH8pmf4sbs6ocx5xw17RNiglozKQ9A16QjfRoBxEkll/ohF3ZTgDlNQSxkJ4kPniVRb3i6eWuSJh3u5egPdUcHoIMjtHWyfbyga3sBsttJ2B1qLRpvlOsPdmkEECeVXOyDbPduOYDk6IEhq41kXSQX4hwhFnJ9dmd0AIkODX6AuIYh5XfQmb/FAIU90Ge2kswLPRfTZyYV4sQDndAf8GoEWN+3nYMw5Z2nANc0BbGQ6P3Rf9IS1Gd3iMZEdhcXJ2Z5kfBpRzAh80JQaOnle92+qr5TiTBvuqHuLUJCjhePlc3EjemDJqj7XFD3l0fu+Tcwty4hNcOz6QcR4JGP2qA75IubpPcb7jtAwpMZHjEPGuO9Rp+WICapez8Ud9jm+K8D7Nhf5duR1Yd4eWj3a/9OANNLH/u0nlssHk159n8SYOcTL+ZqCf4J5Y3StYeTrHvELR6M+xg63V9SwLjK7rT5SAAAAABJRU5ErkJggg==" InformativeScreenshot="33133f03d861caa47a550d7350d4f2d1.png" IsExactTitleEnabled="True" Selector="&lt;wnd app='phoneexperiencehost.exe' cls='WinUIDesktopWin32WindowClass' title='Phone Link'/&gt;" />
+                      </uix:NApplicationCard.TargetApp>
+                    </uix:NApplicationCard>
+                  </Sequence>
+                </ActivityAction>
+              </ueab:ExcelApplicationCard.Body>
+            </ueab:ExcelApplicationCard>
+          </Sequence>
+        </ActivityAction>
+      </ueab:ExcelProcessScopeX.Body>
+    </ueab:ExcelProcessScopeX>
+  </Sequence>
+</Activity>
